@@ -1,37 +1,50 @@
-https://drive.google.com/drive/folders/18bneIIo4eAifdK7fQwMu7o0hNUg22j8K
+# Lund Academy
 
-# Salient
+Lund Academy is a Next.js marketing and conversion website for Lund program landing pages, event pages, and course content.
 
-Salient is a [Tailwind UI](https://tailwindui.com) site template built using [Tailwind CSS](https://tailwindcss.com) and [Next.js](https://nextjs.org).
+The app is in `src` and uses the App Router with a componentized structure for landing sections, course pages, and event flows.
 
-## Getting started
+## What’s in this repo
 
-To get started with this template, first install the npm dependencies:
+- `src/app`: Route pages and layouts.
+  - `cursos/` for course pages
+  - `eventos/` for event-specific pages and success states
+  - `layout.tsx`, shared page shell and metadata
+- `src/components`: Feature sections and reusable UI blocks.
+- `src/components/ui`: Shared UI primitives.
+- `src/hooks`: Reusable React hooks.
+- `src/lib`: Utility functions.
+- `src/styles`: Global/tailwind styling.
+- `public`: Static assets such as course/event images and media.
+
+## Getting Started
 
 ```bash
 npm install
-```
-
-Next, run the development server:
-
-```bash
 npm run dev
 ```
 
-Finally, open [http://localhost:3000](http://localhost:3000) in your browser to view the website.
+Then open `http://localhost:3000`.
 
-## Customizing
+## Useful scripts
 
-You can start editing this template by modifying the files in the `/src` folder. The site will auto-update as you edit these files.
+- `npm run dev`: Start development server with Turbopack.
+- `npm run build`: Build production output.
+- `npm run start`: Run production server.
+- `npm run lint`: Run ESLint checks.
+- `npm run postbuild`: Generate sitemap (`next-sitemap`) after build.
+- `npm run clean`: Remove `dist` if generated.
+
+## Development notes
+
+- React + TypeScript with Next.js 15 (App Router).
+- Styling is managed with Tailwind CSS and custom global styles in `src/styles`.
+- Keep marketing copy and sections in `src/components` and route grouping in `src/app`.
+
+## Deployment
+
+Use Vercel or any Next.js-compatible host and set production environment variables in your deployment platform.
 
 ## License
 
-This site template is a commercial product and is licensed under the [Tailwind UI license](https://tailwindui.com/license).
-
-## Learn more
-
-To learn more about the technologies used in this site template, see the following resources:
-
-- [Tailwind CSS](https://tailwindcss.com/docs) - the official Tailwind CSS documentation
-- [Next.js](https://nextjs.org/docs) - the official Next.js documentation
-- [Headless UI](https://headlessui.dev) - the official Headless UI documentation
+This repository contains a project derived from a licensed Tailwind UI template. Verify asset/license constraints before redistributing or creating derivative themes.
