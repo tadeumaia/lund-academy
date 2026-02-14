@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://www.lundacademy.com.br
+
+# Sitemaps
+Sitemap: https://www.lundacademy.com.br/sitemap.xml
