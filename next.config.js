@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 
 module.exports = {
+  cacheComponents: true,
   images: {
     remotePatterns: [
       {
@@ -12,9 +13,6 @@ module.exports = {
         hostname: 'hebbkx1anhila5yf.public.blob.vercel-storage.com',
       },
     ],
-  },
-  experimental: {
-    ppr: true,
   },
   async redirects() {
     return [
